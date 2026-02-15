@@ -1,0 +1,148 @@
+Introduction
+
+The purpose of this document is to describe the requirements for the Train Seat Reservation System. This system allows users to search trains, check seat availability, book tickets, cancel tickets, and make payments online.
+
+The system will:
+
+Allow users to register and login
+
+Search for trains between stations
+
+Check seat availability
+
+Reserve seats
+
+Cancel reservations
+
+Make online payments
+
+Generate e-tickets
+
+The system will reduce manual work and improve booking efficiency.
+
+
+PNR – Passenger Name Record number
+
+Admin – System administrator
+
+User – Passenger booking the ticket
+
+2. Functional Requirements
+
+
+Users must be able to register with name, email, phone number, and password.
+
+Users must login using valid credentials.
+
+System must allow password reset.
+
+
+
+Users must search trains by:
+
+Source station
+
+Destination station
+
+Date of journey
+
+System must display available trains with timing and fare.
+
+
+System must show available seats by class (Sleeper, AC, General).
+
+System must update availability in real-time.
+
+
+Users must select train and class.
+
+Users must enter passenger details.
+
+System must generate PNR number.
+
+System must confirm booking after successful payment.
+
+
+
+Users must cancel tickets before departure.
+
+System must calculate refund amount.
+
+System must update seat availability after cancellation.
+
+
+Admin can add, update, or delete train details.
+
+Admin can view booking reports.
+
+Admin can manage user accounts.
+
+3. Non-Functional Requirements
+
+System must respond within 3 seconds for search requests.
+
+System must support multiple users at the same time.
+
+System must handle high traffic during peak hours.
+
+
+User passwords must be encrypted.
+
+Payment transactions must be secure.
+
+Only authorized admin can modify train details.
+
+
+System must be available 24/7.
+
+Data must not be lost during system failure.
+
+Regular database backup must be maintained.
+
+User interface must be simple and easy to understand.
+
+System must support English language.
+
+Clear error messages must be shown.
+
+4. Interface Requirements
+
+
+Login Page
+
+Registration Page
+
+Train Search Page
+
+Booking Page
+
+Payment Page
+
+Ticket Confirmation Page
+
+System must work on:
+
+Desktop
+
+Laptop
+
+Mobile devices
+
+
+
+Database (MySQL/Oracle)
+
+Payment Gateway API
+
+Web Browser (Chrome, Edge, Firefox)
+
+
+System must be developed using web technologies (HTML, CSS, Java/Python/PHP).
+
+Must use relational database.
+
+Must follow government railway booking rules.
+
+Must comply with data protection laws.
+
+Budget and development time limitations.
